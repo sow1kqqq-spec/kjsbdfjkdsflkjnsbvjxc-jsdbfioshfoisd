@@ -1,0 +1,2 @@
+# Python 3.13 | Telegram group_bot | pip | engine N/A
+Telethon==1.45.0
